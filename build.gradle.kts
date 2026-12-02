@@ -9,7 +9,7 @@ sykepengerDeployable {
 }
 
 dependencies {
-    implementation(libs.kafka.clients)
+    implementation(libs.tbd.kafka)
     implementation(libs.logback.classic)
     implementation(libs.logstash.logback.encoder)
 

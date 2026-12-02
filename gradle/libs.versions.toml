@@ -1,10 +1,11 @@
 [versions]
 sykepengerGradlePlugins = "20261129.0010"
+tbd-libs = "20261201.1510"
 
 [libraries]
 jackson-module-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
 json-schema-validator = "com.networknt:json-schema-validator:3.0.9"
-kafka-clients = { module = "org.apache.kafka:kafka-clients" }
+tbd-kafka = { module = "com.github.navikt.tbd-libs:kafka", version.ref = "tbd-libs" }
 ktor-client-cio = { module = "io.ktor:ktor-client-cio" }
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3" }
 ktor-server-callLogging = { module = "io.ktor:ktor-server-call-logging" }
